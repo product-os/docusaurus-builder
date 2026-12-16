@@ -15,7 +15,7 @@
     "test": "echo \"No test specified\" && exit 0"
   },
   "dependencies": {
-    "@cmfcmf/docusaurus-search-local": "^1.2.0",
+    "@cmfcmf/docusaurus-search-local": "^2.0.1",
     "@docusaurus/core": "^3.5.2",
     "@docusaurus/preset-classic": "^3.5.2",
     "@docusaurus/theme-mermaid": "^3.5.2",
@@ -49,11 +49,5 @@
   },
   "versionist": {
     "publishedAt": "2022-11-10T06:24:32.816Z"
-  },
-  "overrides": {
-    "@cmfcmf/docusaurus-search-local": {
-      "@docusaurus/core": "^3.5.2"
-    },
-    "cheerio": "1.2.0"
   }
 }
