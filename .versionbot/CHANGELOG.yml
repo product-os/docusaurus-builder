@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update dependency flowzonify to v0.4.23
+      hash: f57e60b725f3b12a0258262395fb1fd25734c43c
+      body: |
+        Update flowzonify from 0.0.0 to 0.4.23
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 2.1.71
+  title: ""
+  date: 2026-12-17T17:40:36.743Z
+- commits:
     - subject: Update docusaurus-search-local to v2 and drop the cheerio override
       hash: 540910e816923ac5d97611e79b0d3f9ef4f59cad
       body: |
