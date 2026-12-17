@@ -1,4 +1,44 @@
 - commits:
+    - subject: Update docusaurus-search-local to v2 and drop the cheerio override
+      hash: 540910e816923ac5d97611e79b0d3f9ef4f59cad
+      body: |
+        search-local 1.x imports cheerio as a default export. cheerio 1.0.0
+        dropped that export, so html2text() throws "Cannot read properties of
+        undefined (reading 'load')" in postBuild. The override bumped cheerio to
+        1.1.2 in v2.1.41, which broke every website build that pulled v2.1.43
+        and got the flowzone bump reverted.
+
+        search-local 2.x supports Docusaurus 3 and cheerio 1.x, so both
+        overrides go. The Renovate config goes too. Renovate never read it from
+        .github/workflows/, and it only extended the org preset Renovate already
+        applies.
+      footer:
+        Change-type: patch
+        change-type: patch
+        Signed-off-by: Kyle Harding <kyle@balena.io>
+        signed-off-by: Kyle Harding <kyle@balena.io>
+      author: Kyle Harding
+      nested: []
+    - subject: Update base image to Node 24 on bookworm
+      hash: cd063a08cb7acb8951edd66439da8f3491bd206b
+      body: |
+        node:20-buster-slim is past EOL on both counts: Node 20 and Debian
+        buster. Renovate could not move it, because it keeps the -buster-slim
+        suffix and node stopped publishing buster tags after 20.15.0.
+
+        Move to node:24-bookworm-slim, the current LTS. Every engines range in
+        the lockfile accepts it.
+      footer:
+        Change-type: patch
+        change-type: patch
+        Signed-off-by: Kyle Harding <kyle@balena.io>
+        signed-off-by: Kyle Harding <kyle@balena.io>
+      author: Kyle Harding
+      nested: []
+  version: 2.1.70
+  title: ""
+  date: 2026-12-17T17:20:48.929Z
+- commits:
     - subject: Pin dependencies
       hash: 2506659ee392bf5a35b126e552db21881141e0aa
       body: |
